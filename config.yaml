@@ -1,0 +1,9 @@
+inventory:
+  options:
+    group_file: c:/Code/network-toolbox/tools/wiping config/inventory/groups.yaml
+    host_file: c:/Code/network-toolbox/tools/wiping config/inventory/hosts.yaml
+  plugin: SimpleInventory
+runner:
+  options:
+    num_workers: 50
+  plugin: threaded

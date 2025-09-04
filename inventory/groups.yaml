@@ -1,0 +1,13 @@
+cisco_switches:
+  connection_options:
+    netmiko:
+      extras:
+        conn_timeout: 120
+        fast_cli: false
+        global_delay_factor: 4
+        read_timeout_override: 300
+        secret: Prime@il!
+        timeout: 300
+  password: Prime@il!
+  platform: cisco_ios
+  username: primeadmin
